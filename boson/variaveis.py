@@ -1,7 +1,10 @@
 # Declaração de variáveis;
 
 # literal string;
-# nome_usuario = "Elcio Lucena"
+# nome = 'Elcio Lucena'
+# print(nome)
+
+# nome_usuario = 'Elcio Lucena'
 # print(nome_usuario)
 
 # numérica;
@@ -9,7 +12,7 @@
 # n1 = n2 = n3 = n4 = 0.0  # float;
 
 # tipos diferentes;
-# nome, idade = "Elcio", 64
+# nome, idade = 'Elcio', 64
 
 # lógica booleana;
 estado = True
@@ -35,6 +38,3 @@ x = 20
 y = 50
 r = x * y
 print(r)
-
-
-

@@ -8,11 +8,11 @@
 # print(nome_usuario)
 
 # numérica;
-# media = 0  # inteira;
-# n1 = n2 = n3 = n4 = 0.0  # float;
+media = 0  # inteiro;
+n1 = n2 = n3 = n4 = 0.0  # float;
 
 # tipos diferentes;
-# nome, idade = 'Elcio', 64
+nome, idade = "Elcio", 64
 
 # lógica booleana;
 estado = True
